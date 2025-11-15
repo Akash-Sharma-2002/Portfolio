@@ -1,0 +1,130 @@
+.projectSection {
+  width: 100%;
+  padding-top: 100px;
+}
+
+.heading {
+  font-size: 48px;
+  margin-bottom: 100px;
+  background-color: #605b5b;
+  text-transform: capitalize;
+  text-align: center;
+  color: #150000;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-stroke: 8px transparent;
+  z-index: 9;
+}
+
+.projectContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 100px;
+  padding: 50px;
+}
+
+.projectCard {
+  width: 100%;
+  height: 450px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.projectImg {
+  width: 100%;
+  height: 90%;
+  border-radius: 20px;
+  transition: 0.2s;
+}
+
+.projectContent {
+  position: absolute;
+  top: 30px;
+  padding: 40px;
+  color: #000;
+  transition: 0.8s ease-out;
+  opacity: 0;
+}
+
+.projectTitle {
+  font-size: 50px;
+  text-transform: capitalize;
+  text-align: center;
+  font-weight: 500;
+  color: #000;
+}
+
+.projectInfo {
+  margin: 20px;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  color: #000;
+}
+
+.projectBtnGrp {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 20px;
+}
+
+.projectBtn {
+  height: 40px;
+  text-transform: capitalize;
+  font-size: 18px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.projectBtn:hover,
+.projectBtn.live:hover {
+  background-color: yellowgreen;
+  color: #000;
+}
+.projectBtn.github a {
+  color: #fff;
+  text-decoration: none;
+}
+.projectBtn.live a {
+  color: #fff;
+  text-decoration: none;
+}
+.projectBtn.live {
+  background: none;
+  border: 2px solid #fff;
+}
+
+.projectCard:hover .projectImg {
+  filter: blur(15px);
+}
+
+.projectCard:hover .projectContent {
+  opacity: 1;
+}
+
+@media (max-width: 799px) {
+  .projectContainer {
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 50px;
+  }
+}
+
+@media (max-width: 477px) {
+  .projectSection {
+    padding-top: 0px;
+  }
+  .projectContainer {
+    grid-template-columns: repeat(1, 1fr);
+    grid-gap: 40px;
+    padding: 15px;
+  }
+  .projectImg {
+    height: 75%;
+  }
+  .projectContent {
+    padding: 0;
+  }
+}

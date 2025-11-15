@@ -1,0 +1,63 @@
+.navbar {
+  padding: 10px 60px;
+  background-color: #272727;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 99;
+}
+
+.navbar .profile img {
+  height: 70px;
+  width: 70px;
+}
+
+.times {
+  display: none;
+  height: 20px;
+  width: 20px;
+  position: absolute;
+  top: -20%;
+  left: 30%;
+}
+
+.navbar ul {
+  display: flex;
+  width: 80%;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #b6bf04;
+}
+
+@media (max-width: 477px) {
+  .navbar {
+    padding: 10px 0;
+    background-color: #2727270a;
+    box-shadow: none;
+  }
+  .navbar .profile img {
+    margin-left: 20px;
+  }
+  .navbar ul {
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    gap: 20px;
+    top: 90%;
+    right: 300px;
+    transition: 0.3s ease;
+  }
+  .times {
+    display: inline-block;
+  }
+  .navbar ul.open {
+    right: 60px;
+  }
+}
